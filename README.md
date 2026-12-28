@@ -3,12 +3,11 @@
 #
 colorclassic_video_processor is an ongoing reverse‑engineering project to recreate the functionality of the XC1186B video processor IC (sometimes known as a "jungle chip") found on the Macintosh Color Classic analog board by designing a replacement PCB that is pin‑compatible with the XC1186B. The goal is not a circuit‑for‑circuit replica but a practical drop‑in replacement that reproduces the processor’s essential behavior (with some features intentionally simplified or omitted and the possibility of adding new capabilities). A major part of the design philosophy is to make use of discrete components in fully custom circuitry, rather than commercial ICs, as much as possible. This helps to ensure that exact behavior is very well understood and documented, while also avoiding future parts obsolescence. Development has progressed to the point where the vast majority of features have been implemented, enabling a Color Classic to generate all required CRT signals for 640×480 VGA operation on machines that were previously modded for that mode. Other resolution modes are also compatible (see "Current Capabilities" below). The horizontal deflection pulse, vertical deflection sawtooth waveform, and RGB pre-amps are some of the major circuit subsystems that have been implemented. With little available documentation on the XC1186B itself, functionality had to be initially inferred through a long process of signal measurement, route tracing, enabling/disabling various circuit sections, and reproduction of parts of the analog board's schematic. (See my latest partial analog board schematic [here](https://github.com/jonschultz/colorclassic_video_processor/blob/main/images/CC_analog_video_section_20260513A.pdf)). Much of that work is documented here, albeit most of it after the fact. Multiple revisions of PCBs with hand-assembled components have been tested. The latest is v4.2.2. If you want to skip a lot of details and go directly to downloading the design and fabrication files, go [here](https://github.com/jonschultz/colorclassic_video_processor/blob/main/fabrication.md).<br><br>
 
-## Current Capabilities (v4.2.2)
+## Current Capabilities (v4.3.0)
 * Support for 640x480 resolution at 60Hz refresh and 800x600 resolution at 56Hz refresh on VGA-modded Color Classics, or the "standard" 512x384 resolution at 60Hz refresh. Other resolutions, horizontal and vertical frequencies are also likely to work, but haven't been tested.<br>
-* Brightness and Contrast adjustment functional by way of MacOS software controls, such as through the "Screen" control panel. Contrast adjustments are also functional by way of the front bezel buttons.<br>
-* Large dynamic range adjustment of individual RGB channel gain is available using on-board potentiometers.<br>
+* Brightness and Contrast adjustment functional by way of MacOS software controls, such as through the "Screen" control panel. Contrast adjustments are also functional by way of the front bezel buttons, as well as through the sub-contrast rear potentiometer.<br>
+* Fine-tuning of blue and green channel gains are possible through the use of the analog board's associated rear potentiometers, functioning similarly to the XC1186B. (New for v4.3.0)<br>
 * All geometry adjustment functions by way of the Color Classic's analog board rear potentiometers are functional.<br>
-* Many of the color adjustment functions by way of the Color Classic's analog board rear potentiometers are currently functional, except for "Green Gain" and "Blue Gain". However, these functions are available with the on-board pots (mentioned above).<br>
 * Very high bandwidth RGB preamps on-board, providing very sharp images and exceptional color reproduction.<br>
 * VGA output capability for external displays with associated on-board pin header.<br><br>
 
@@ -19,8 +18,6 @@ colorclassic_video_processor is an ongoing reverse‑engineering project to recr
 * All of my testing has been on my "Mystic"-upgraded (performed by me) Color Classic, using an LC575 logic board with 32MB of RAM and 1MB of VRAM. The analog board was modified using the "VGA mod", though I've gone back and forth between the 68V and 84V B+ modifications in order to test both at different times. I've also made modifications to easily switch back and forth between the stock sense line configuration and the VGA configuration, allowing me to test 512x384 resolution to some extent. The vast majority of my testing has been at 640x480 resolution, 60Hz refresh, using 68V for the B+. Quite a lot of work in v4 has gone into supporting a range of resolutions and frequencies, some with more testing than others.<br><br>
 
 ## Coming Soon (maybe)
-* Possible support for the "Green Gain" and "Blue Gain" analog board potentiometers.<br>
-* Ability to swap between Contrast or Brightness association with front bezel controls using an on-board physical switch.<br>
 * See [Future and Ongoing Work](future.md)<br><br>
 
 #
