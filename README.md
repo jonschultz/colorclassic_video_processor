@@ -21,11 +21,11 @@ colorclassic_video_processor is an ongoing reverse‑engineering project to recr
 * See [Future and Ongoing Work](future.md)<br><br>
 
 #
-![PCB1](images/PCB_v4.2.2_2.PNG)
+![PCB1](images/PCB_v4.3.0_C.PNG)
 <br>
-Vendor-fabricated, hand-assembled PCBA (v4.2.1 PCB, identical layout to 4.2.2). The outline of the PCB is quite unusual, in order maximize board area within the video "cage", while providing clearance to other nearby discrete components.
+Vendor-fabricated, hand-assembled PCBA (v4.3.0). The outline of the PCB is quite unusual, in order maximize board area within the video "cage", while providing clearance to other nearby discrete components. (The insulated jumper wire across the width of the board, connecting CONN2 and CONN3 serves simply as a convenient handle for lifting the board out of the cage as necessary.)
 <br><br><br>
-![PCB2](images/PCB_v4.2.2_3.PNG)
+![PCB2](images/PCB_v4.3.0_D.PNG)
 <br>
 Bottom side of the PCBA, showing pins and additional circuitry.
 <br><br><br>
@@ -33,9 +33,9 @@ Bottom side of the PCBA, showing pins and additional circuitry.
 <br>
 The video "cage" on the analog board, showing the original XC1186B removed and 2x 21 pin sockets (Preci-dip 317-87-121-41-005101) installed for quick installation and removal of the custom PCBA.
 <br><br><br>
-![socket1](images/PCB_v4.2.2_1.PNG)
+![socket1](images/PCB_v4.3.0_B.PNG)
 <br>
-The v4.2.1 PCBA installed in the sockets.
+The v4.3.0 PCBA installed in the sockets.
 <br><br><br>
 ![boot](images/boot2.PNG)
 <br>
