@@ -17,6 +17,7 @@ Change Log:
   - R36 -> 100k to increase 5V filtering, compensating for reduced voltage across R2 due to addition of D15
   - R85 -> 470
   - R77 -> 143k
+<br><br>
 * 11/7/2026 - Updated to the V4.2.2 design (design and output files provided in new release). Includes VGA output capability for external displays, running in parallel with the CC's internal display. Corrects some small routing errors. Replaces many of the BJT part numbers with better spec'ed parts.<br><br>
 * 7/26/2026 - Updated to the v4 design (v4.0.1 design and output files provided as first release), including lots of improvements and a true EDA-based design using KiCad.<br><br>
 * 5/24/2026 - Changed R54 value to 1k and changed D8 to Schottky. Both changes were required to achieve faster HSYNC edge detection at higher resolutions, with more support coming in the future.<br><br>
