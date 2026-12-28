@@ -1,6 +1,22 @@
 [![schem_4.3.3](images/ccvp_v4.3.0_schem.PNG)](images/ccvp_v4.3.0.pdf)
 #
 Change Log:
+* 12/27/2026 - Updated to v4.3.0 design (design and output files provided in new release)
+  - Converted RGB gain pots to fixed resistors
+  - Incorporated RGB gain inputs as voltages averaged with contrast voltage at each RGB JFET
+  - Schottky across R81 to speed discharge of Q41 base
+  - R69 -> 22k
+  - R105 -> 15k to raise nominal phase voltage
+  - Converted many 1206s to 0805s
+  - Changed the front-end vertical sync inverter from PNP to NPN
+  - Moved green output buffer BJT to front side to match red and blue
+  - Move gain JFETs to front side, next to gain setting resistors
+  - Added diagnostic LED that illuminates when HDRIVE is pulsing
+  - Convert VH divider into current source biasing circuit to increase dynamic range and reduce dependence on actual 8V supply voltage
+  - R2 -> 383
+  - R36 -> 100k to increase 5V filtering, compensating for reduced voltage across R2 due to addition of D15
+  - R85 -> 470
+  - R77 -> 143k
 * 11/7/2026 - Updated to the V4.2.2 design (design and output files provided in new release). Includes VGA output capability for external displays, running in parallel with the CC's internal display. Corrects some small routing errors. Replaces many of the BJT part numbers with better spec'ed parts.<br><br>
 * 7/26/2026 - Updated to the v4 design (v4.0.1 design and output files provided as first release), including lots of improvements and a true EDA-based design using KiCad.<br><br>
 * 5/24/2026 - Changed R54 value to 1k and changed D8 to Schottky. Both changes were required to achieve faster HSYNC edge detection at higher resolutions, with more support coming in the future.<br><br>
