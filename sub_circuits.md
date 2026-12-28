@@ -1,4 +1,4 @@
-[![schem_4.3.3](images/ccvp_v4.3.0_schem.PNG)](images/video_processor_schem_20261227A.pdf)
+[![schem_4.3.3](images/ccvp_v4.3.0_schem.PNG)](images/ccvp_v4.3.0.pdf)
 #
 Change Log:
 * 11/7/2026 - Updated to the V4.2.2 design (design and output files provided in new release). Includes VGA output capability for external displays, running in parallel with the CC's internal display. Corrects some small routing errors. Replaces many of the BJT part numbers with better spec'ed parts.<br><br>
